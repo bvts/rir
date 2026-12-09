@@ -1,0 +1,9 @@
+name: Improvement
+description: Suggest a focused improvement to RiR.
+body:
+  - type: textarea
+    attributes:
+      label: Problem and proposed change
+      description: Explain the workflow gap, who it affects, and how the change can be checked.
+    validations:
+      required: true

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F9FAFD">
+  <meta name="description" content="RiR is a developer skill for careful Rust rewrites. Understand the original, change the implementation, and verify behavior with evidence.">
+  <meta property="og:title" content="RiR — New foundations. Same intent.">
+  <meta property="og:description" content="A developer skill for careful Rust rewrites. Preserve the contract. Verify the change.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bvts.github.io/rir/">
+  <meta property="og:image" content="https://bvts.github.io/rir/assets/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://bvts.github.io/rir/">
+  <link rel="icon" type="image/svg+xml" href="assets/rir-app-icon-light.svg">
+  <link rel="apple-touch-icon" href="assets/rir-app-icon-light-180.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <title>RiR — New foundations. Same intent.</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="#" aria-label="RiR home"><img src="assets/rir-wordmark-light.svg" width="124" height="40" alt="RiR"></a>
+    <nav aria-label="Main navigation">
+      <a href="#method">The method</a><a href="#evidence">Verification</a><a href="https://github.com/bvts/rir" class="repo-link">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="blue-dot" aria-hidden="true"></span> REWRITE IN RUST</p>
+        <h1 id="hero-title">New foundations.<br><span>Same intent.</span></h1>
+        <p class="intro">Your software has a contract.<br>Change the implementation with care.</p>
+        <p class="hero-detail">RiR gives your coding agent a disciplined path from an existing project to a Rust rewrite, with preservation as the goal and verification as part of the work.</p>
+        <div class="actions"><a class="button primary" href="#start">Get the skill <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/bvts/rir/blob/main/rir/SKILL.md">Read the workflow <span aria-hidden="true">→</span></a></div>
+        <p class="small-note">Open source · Agent skill + verification tooling</p>
+      </div>
+      <div class="rewrite-visual" role="img" aria-label="Conceptual workflow: an original project passes through RiR into a Rust rewrite, with observable behavior as the shared contract.">
+        <div class="visual-grid"></div>
+        <div class="visual-label">A NEW IMPLEMENTATION. A FAMILIAR CONTRACT.</div>
+        <div class="project-card original"><span class="card-kicker">01 / THE ORIGINAL</span><strong>Your project</strong><span class="code-line long"></span><span class="code-line medium"></span><span class="code-line short"></span><span class="card-meta">Features · interfaces · data</span></div>
+        <div class="connector connector-one"></div>
+        <div class="gear-tile"><img src="assets/rir-symbol-light.svg" alt="" width="110" height="110"></div>
+        <div class="connector connector-two"></div>
+        <div class="project-card target"><span class="card-kicker">02 / THE REWRITE</span><strong>A Rust foundation</strong><span class="code-line long"></span><span class="code-line medium"></span><span class="code-line short"></span><span class="card-meta">A considered implementation</span></div>
+        <div class="contract"><span class="contract-dot"></span> Observable behavior <span class="contract-line"></span> the shared contract</div>
+        <span class="visual-footnote">Workflow illustration, not a migration result.</span>
+      </div>
+    </section>
+    <div class="principles wrap" aria-label="Principles"><span>Understand before changing.</span><span>Preserve what users rely on.</span><span>Measure before claiming.</span></div>
+    <section id="method" class="method section wrap" aria-labelledby="method-title">
+      <div class="section-heading"><p class="eyebrow">01 / THE METHOD</p><h2 id="method-title">A rewrite is a process.<br><span>Give it a structure.</span></h2><p>Four phases, explicit checks, and a record of what is known. Enough structure to carry the work through.</p></div>
+      <div class="phase-list">
+        <article class="phase"><span class="phase-number">01</span><div><h3>Analyze what exists.</h3><p>Trace features, dependencies, interfaces, assets, and persistence. Capture the original before changing it.</p></div><span class="phase-art" aria-hidden="true">↳</span></article>
+        <article class="phase"><span class="phase-number">02</span><div><h3>Plan the right boundaries.</h3><p>Choose where Rust belongs. Map every contract to an acceptance check and retain required runtimes where justified.</p></div><span class="phase-art" aria-hidden="true">⌁</span></article>
+        <article class="phase"><span class="phase-number">03</span><div><h3>Build in working slices.</h3><p>Migrate feature by feature. Keep the application runnable, the original available, and progress easy to resume.</p></div><span class="phase-art" aria-hidden="true">↗</span></article>
+        <article class="phase"><span class="phase-number">04</span><div><h3>Verify. Repair. Measure.</h3><p>Compare observable behavior, inspect visual fidelity, repair regressions, and measure performance on equivalent work.</p></div><span class="phase-art" aria-hidden="true">◎</span></article>
+      </div>
+    </section>
+    <section id="evidence" class="evidence section" aria-labelledby="evidence-title">
+      <div class="wrap evidence-grid">
+        <div><p class="eyebrow">02 / EVIDENCE OVER ASSUMPTION</p><h2 id="evidence-title">A rewrite.<br><span>With receipts.</span></h2><p class="body-copy">The included CLI helper compares the original and replacement against the same configured inputs. Exact bytes. Explicit outcomes. Evidence you can inspect.</p><a class="text-link" href="https://github.com/bvts/rir/blob/main/rir/references/execution.md">Explore the verification guide <span aria-hidden="true">→</span></a></div>
+        <div class="evidence-card"><div class="card-top"><span>THE CLI COMPARISON HELPER</span><span class="pill">Python 3.10+</span></div><dl><div><dt>stdout</dt><dd>Exact byte comparison</dd></div><div><dt>stderr</dt><dd>Exact byte comparison</dd></div><div><dt>exit code</dt><dd>Same observable outcome</dd></div><div><dt>evidence</dt><dd>Streams, hashes, metadata, report</dd></div></dl><div class="outcomes"><span><i class="status passed"></i> Passed</span><span><i class="status failed"></i> Mismatched</span><span><i class="status blocked"></i> Blocked</span></div><p class="card-disclaimer">Outcome types, not reported project results. CLI captures do not establish UI, API, or persistence fidelity. Timing is diagnostic.</p></div>
+      </div>
+    </section>
+    <section id="start" class="section wrap start" aria-labelledby="start-title">
+      <div class="section-heading"><p class="eyebrow">03 / START WITH YOUR PROJECT</p><h2 id="start-title">Bring the project.<br><span>Add the discipline.</span></h2><p>Install the complete skill folder in your coding agent, then ask it to work through the migration. Your agent and project toolchains do the execution.</p></div>
+      <div class="install-panel">
+        <div class="install-top"><span class="install-label">PROJECT-LOCAL INSTALLATION</span><a href="https://github.com/bvts/rir/blob/main/INSTALL.md">Full guide <span aria-hidden="true">↗</span></a></div>
+        <p>Clone the repository into a new folder, then copy its <code>rir/</code> folder to the destination for your host:</p>
+        <div class="code-block"><code id="clone-command">git clone https://github.com/bvts/rir.git rir-skill</code><button type="button" data-copy="clone-command" aria-label="Copy clone command">Copy</button></div>
+        <div class="host-paths"><div><strong>Claude Code</strong><code>.claude/skills/rir/</code><span>Invoke <code>/rir</code></span></div><div><strong>Codex</strong><code>.agents/skills/rir/</code><span>Invoke <code>$rir</code></span></div></div>
+        <p class="small-note">Copy the entire folder, including its references, scripts, assets, and agent metadata. Use an unoccupied destination.</p>
+        <div class="prompt-heading"><span>THEN ASK YOUR AGENT</span><button type="button" data-copy="starter-prompt" aria-label="Copy migration prompt">Copy prompt</button></div>
+        <p id="starter-prompt" class="starter-prompt">Use the rir skill to analyze this project, plan and implement a Rust rewrite in a separate directory, and verify behavior, visuals, and performance against the original. Preserve interfaces and data. Report measured results and any unverified behavior explicitly.</p>
+        <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="faq section wrap" aria-labelledby="faq-title">
+      <div class="section-heading"><p class="eyebrow">A FEW CLEAR BOUNDARIES</p><h2 id="faq-title">Know what you're<br><span>working with.</span></h2></div>
+      <div class="questions">
+        <details><summary>Is RiR a standalone compiler or migration engine?</summary><p>RiR is an agent skill, reference material, and a CLI comparison helper. Your coding agent reads the instructions and performs the migration using the project's available tools. There is no standalone rewrite engine in this repository.</p></details>
+        <details><summary>Does every project become entirely Rust?</summary><p>Architecture follows compatibility requirements. Browser rendering, native integrations, or other runtimes may need to remain. The workflow requires those decisions to be recorded and retained non-Rust code to be disclosed.</p></details>
+        <details><summary>Are speed or memory improvements guaranteed?</summary><p>No. Performance must be measured for equivalent work in each migration. The workflow asks for release builds, representative workloads, and honest reporting of regressions. No application benchmark results are published here.</p></details>
+        <details><summary>What does a passing CLI comparison prove?</summary><p>That the captured stdout, stderr, and exit codes matched for those configured cases. Filesystem effects, APIs, UI, persistence, platform differences, and untested states require separate checks. The helper is not a sandbox; run trusted commands with sanitized inputs.</p></details>
+        <details><summary>Can I use it with Claude Code?</summary><p>The skill uses a SKILL.md entry point and can be copied into Claude Code's project skill directory. Installation instructions cover the folder layout. RiR is independent and has no official affiliation with Anthropic, OpenAI, or the Rust project. Agent discovery and real migration outcomes must be verified in your environment.</p></details>
+      </div>
+    </section>
+    <section class="closing wrap"><img src="assets/rir-symbol-light.svg" alt="" width="76" height="76"><h2>Preservation is the principle.<br><span>Verification is the work.</span></h2><a class="button primary" href="https://github.com/bvts/rir">Explore RiR on GitHub <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#" aria-label="RiR home"><img src="assets/rir-wordmark-light.svg" alt="RiR" width="112" height="36"></a><p>Rewrite in Rust. An independent project.</p><nav aria-label="Footer"><a href="https://github.com/bvts/rir/blob/main/LICENSE">MIT License</a><a href="https://github.com/bvts/rir/blob/main/CONTRIBUTING.md">Contribute</a><a href="https://github.com/bvts/rir/blob/main/SECURITY.md">Security</a></nav></footer>
+</body>
+</html>

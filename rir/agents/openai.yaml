@@ -1,0 +1,4 @@
+interface:
+  display_name: "RIR — Rewrite in Rust"
+  short_description: "Rewrite projects in Rust while verifying fidelity"
+  default_prompt: "Use $rir to analyze this project, plan and implement a Rust rewrite, and verify behavior, visuals, and performance against the original."

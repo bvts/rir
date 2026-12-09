@@ -1,0 +1,8 @@
+{
+  "baseline": {"argv": ["python", "original/main.py"], "cwd": ".."},
+  "candidate": {"argv": ["replacement/target/release/app"], "cwd": ".."},
+  "cases": [
+    {"name": "empty input", "stdin": "", "timeout_seconds": 10},
+    {"name": "representative input", "stdin": "replace with a real fixture\n", "timeout_seconds": 10}
+  ]
+}

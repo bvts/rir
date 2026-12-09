@@ -1,0 +1,19 @@
+name: Bug report
+description: Report a reproducible problem with the skill, helper, or website.
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Describe the expected and actual behavior. Do not include private data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Include a minimal sanitized example, revision, Python version, OS, and agent host if relevant.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Evidence
+      description: Sanitized output or screenshots, with unverified details clearly marked.
