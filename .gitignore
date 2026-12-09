@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+test-temp/
+rir-test-*/
+brag-output*/
+.preview/
+.DS_Store
