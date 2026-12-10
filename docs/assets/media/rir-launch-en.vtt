@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00.034 --> 00:02.800
+Your project. Rewritten in Rust.
+Understand first. Verify after.
+
+00:02.800 --> 00:05.000
+Bring the whole project.
+App, modules, assets. More than source code.
+
+00:05.000 --> 00:07.400
+Understand it. Capture the baseline.
+Structure. Behavior. Boundaries.
+
+00:07.400 --> 00:09.500
+Plan the right rewrite.
+Interfaces, data, visuals, Rust boundaries.
+
+00:09.500 --> 00:12.800
+Change the implementation.
+Preservation is the design goal.
+
+00:12.800 --> 00:16.000
+A new foundation.
+Rust at the center.
+
+00:16.000 --> 00:19.000
+Keep the intent.
+Behavior. Interfaces. Visuals.
+
+00:19.000 --> 00:21.700
+Compare, don't assume.
+The CLI helper: stdout, stderr, exit code.
+
+00:21.700 --> 00:24.700
+Inspect the details.
+Layouts. States. Interactions.
+
+00:24.700 --> 00:27.000
+Measure the result. Speed. Memory.
+Measure. Never assume.
+
+00:27.000 --> 00:30.000
+Rewrite in Rust. New foundations. Same intent.
+Understand. Rewrite. Verify.

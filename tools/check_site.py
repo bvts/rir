@@ -20,7 +20,7 @@ class Page(HTMLParser):
             if values['id'] in self.ids:
                 raise ValueError(f'Duplicate id {values["id"]}')
             self.ids.add(values['id'])
-        for attr in ('src', 'href'):
+        for attr in ('src', 'href', 'poster'):
             if values.get(attr):
                 self.refs.append(values[attr])
         if 'data-copy' in values:
