@@ -10,11 +10,15 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
       status.textContent = button.dataset.copy === 'clone-command' ? 'Clone command copied.' : 'Migration prompt copied.';
     } catch {
       const selection = window.getSelection();
+      if (!selection) {
+        status.textContent = 'Clipboard unavailable. Select the text and copy it.';
+        return;
+      }
       const range = document.createRange();
       range.selectNodeContents(source);
       selection.removeAllRanges();
       selection.addRange(range);
-      status.textContent = 'Text selected. Use your device’s Copy command.';
+      status.textContent = 'Text selected. Use the Copy command on your device.';
     }
   });
 });
